@@ -1,0 +1,221 @@
+/* General Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #f4f7fc;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #123c69;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 16px;
+}
+
+/* Navigation */
+nav {
+    background-color: #1d5b96;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffda79;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    margin: 25px auto;
+    padding: 35px;
+    width: 85%;
+    max-width: 1000px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    color: #123c69;
+    margin-bottom: 15px;
+}
+
+section p {
+    line-height: 1.7;
+}
+
+/* Button */
+button {
+    background-color: #1d5b96;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #123c69;
+}
+
+/* Footer */
+footer {
+    background-color: #123c69;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        width: 94%;
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+}
+/* Scholarship Eligibility Form */
+
+#check {
+    background-color: #ffffff;
+    padding: 30px;
+    margin: 25px auto;
+    border-radius: 10px;
+}
+
+#scholarshipForm {
+    max-width: 650px;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#scholarshipForm label {
+    display: block;
+    font-weight: bold;
+    margin-top: 8px;
+    color: #333333;
+}
+
+#scholarshipForm input,
+#scholarshipForm select {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+#scholarshipForm button {
+    background-color: #1769aa;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-top: 15px;
+}
+
+#scholarshipForm button:hover {
+    background-color: #0d4778;
+}
+
+#result {
+    margin-top: 20px;
+    font-weight: bold;
+}
+#directory {
+    padding: 30px;
+    background: #f4f8ff;
+}
+
+#schemeSearch,
+#schemeCategory {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+#schemeList {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+    gap: 15px;
+}
+
+#schemeList .scholarship {
+    background: white;
+    padding: 18px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ddd;
+}
+#contact {
+    padding: 30px;
+    background: #f4f8ff;
+    text-align: center;
+}
+
+.contact-card {
+    background: white;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px #ddd;
+    text-align: left;
+}
+
+.contact-card a {
+    color: #0878d1;
+    text-decoration: none;
+}
+
+.contact-card a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background: #123b68;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
